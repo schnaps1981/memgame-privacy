@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Match: Animal Cards</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbfaf7;
+    --fg: #1c1b18;
+    --muted: #5d594f;
+    --accent: #2f6f4e;
+    --card: #ffffff;
+    --border: #e4e0d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16150f;
+      --fg: #ece9e0;
+      --muted: #a7a294;
+      --accent: #7fc39b;
+      --card: #1f1e17;
+      --border: #34322a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 64px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  .tagline { color: var(--muted); margin: 0 0 32px; font-size: 18px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+  }
+  footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Memory Match: Animal Cards</h1>
+  <p class="tagline">A classic memory game with cartoon animal cards. Flip, match pairs, train your brain.</p>
+
+  <div class="card">
+    <h2>Get the game</h2>
+    <p><a href="https://play.google.com/store/apps/details?id=com.rapid.memgame">Download on Google Play</a> &mdash; free, no ads, no purchases.</p>
+  </div>
+
+  <h2>About</h2>
+  <p>Flip the cards, remember where they are, and match every pair before the timer runs out.
+  Board sizes range from a quick 4&times;4 grid to a 8&times;8 challenge. Rounds are short, so the
+  game fits a coffee break as well as a long commute.</p>
+  <ul>
+    <li>Several board sizes and card packs</li>
+    <li>Themes, game history and personal bests, stored on your device</li>
+    <li>Google Play Games leaderboards and achievements</li>
+    <li>No advertising, no in-app purchases, no sign-up</li>
+  </ul>
+
+  <h2>Support and privacy</h2>
+  <p>Questions, bug reports and feedback: <a href="mailto:schnaps1981@gmail.com">schnaps1981@gmail.com</a>.</p>
+  <p>Read the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    <p>Memory Match: Animal Cards &mdash; <code>com.rapid.memgame</code></p>
+  </footer>
+</main>
+</body>
+</html>
